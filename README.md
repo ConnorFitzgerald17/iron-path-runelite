@@ -1,8 +1,10 @@
 # Iron Path RuneLite plugin
 
+> **Discontinued.** Iron Path has shut down, and this plugin is being removed from the RuneLite Plugin Hub. The Iron Path API now rejects every request, so the plugin cannot sync data. Uninstall it from the Plugin Hub panel in RuneLite. This repository is kept for reference only.
+
 The companion plugin synchronizes real skill XP, quest states, bank/inventory/equipment snapshots, Collection Log counts, observed NPC kills, and loot to the Iron Path web app. It does not read or store Jagex, RuneLite, Discord, or email credentials.
 
-The web application and API are live at [ironpathosrs.com](https://www.ironpathosrs.com/) and maintained in the separate [`iron-path`](https://github.com/ConnorFitzgerald17/iron-path) repository.
+The web application and API were hosted at ironpathosrs.com and maintained in the separate [`iron-path`](https://github.com/ConnorFitzgerald17/iron-path) repository.
 
 ## Data and privacy
 
